@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cotizador</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <div id="container">
+        <h1 class="main-title">Cotizador de Criptomonedas</h1>
+        <img src="imag/undraw_bull-market_4a8e.svg" alt="">
+        <div id="coin-container">
+            <form id="coin-form">
+            <div class="coin-input-container">
+                <label for="coin-select">ELIGE TU MONEDA</label>
+                <select class="coin-input" id="coin">
+                    <option selected disabled value="">Selecciona una moneda </option>
+                    <option value="USD">Dolar</option>
+                    <option value="EUR">Euro</option>
+                    <option value="ARS">Pesos Argentinos</option>
+                    <option value="VES">Bolivares</option>
+                </select>
+        </div>
+        <div class="coin-input-container">
+            <label for="crypto">ELIGE TU CRIPTOMONEDA </label>
+            <select class="coin-input" id="crypto">
+                <option selected disabled value="">Selecciona una Criptomoneda </option>
+                <option value="BTC">Bitcoin</option>
+                <option value="ETH">Ethereum</option>
+                <option value="LTC">AXS</option>
+                <option value="BNB">Binance coin</option>
+            </select>
+        </div>
+        <div class="coin-input-container">
+            <label for="amount">ELIGE TU CRIPTO</label>
+            <input type="text" class="coin-input" id="amount" placeholder="Monto">
+        </div>
+        <button id="form-btn" type="submit">Cotizar</button>
+        </form>
+
+        <!-- //Div donde se mostrara la informacion de la cotizacion -->
+
+        <div id="coin-info"> </div>
+    </div>
+
+    <div class="main-content">
+    <div id="container">
+      <!-- ... -->
+    </div>
+  </div>
+
+
+    <script src="index.js"></script>
+    <footer>
+        <p> <a href="https://github.com/Abigail2904" target="Abigail Rodríguez">Abigail Rodríguez</a>&copy; 2025 Cotizador de Criptomonedas</p>
+    </footer>
+</body>
+</html>
